@@ -34,11 +34,11 @@ On the first section, enter a 4 digit pin, your choice.
 
 ##### Supporting Documents
 Download the files below and attach them to your submission.
-- [zambia_miru_post_election_evidence.pdf](/miru-systems-kncp/zambia_miru_post_election_evidence.pdf)
-- [drc_miru_post_election_evidence.pdf](/miru-systems-kncp/drc_miru_post_election_evidence.pdf)
-- [iraq_miru_post_election_evidence.pdf](/miru-systems-kncp/iraq_miru_post_election_evidence.pdf)
-- [kyrgyzstan_miru_post_election_evidence.pdf](/miru-systems-kncp/kyrgyzstan_miru_post_election_evidence.pdf)
-- [philippines_miru_post_election_evidence.pdf](/miru-systems-kncp/philippines_miru_post_election_evidence.pdf)
+- [zambia_miru_post_election_evidence.pdf](https://raw.githubusercontent.com/wanainchi/mass-action/main/miru-systems-kncp/zambia_miru_post_election_evidence.pdf)
+- [drc_miru_post_election_evidence.pdf](https://raw.githubusercontent.com/wanainchi/mass-action/main/miru-systems-kncp/drc_miru_post_election_evidence.pdf)
+- [iraq_miru_post_election_evidence.pdf](https://raw.githubusercontent.com/wanainchi/mass-action/main/miru-systems-kncp/iraq_miru_post_election_evidence.pdf)
+- [kyrgyzstan_miru_post_election_evidence.pdf](https://raw.githubusercontent.com/wanainchi/mass-action/main/miru-systems-kncp/kyrgyzstan_miru_post_election_evidence.pdf)
+- [philippines_miru_post_election_evidence.pdf](https://raw.githubusercontent.com/wanainchi/mass-action/main/miru-systems-kncp/philippines_miru_post_election_evidence.pdf)
 
 
 ### Submission
