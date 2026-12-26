@@ -19,4 +19,4 @@ We cannot let Kenya be part of these statistics, while we push local bodies, let
 #### Korean National Contact Point (KNCP)
 This is the government organization that emforces Responsible Business Conduct with OECD Guidelines for Multinational Enterprises.
 
-[Open /miru-systems-kncp](/miru-systems-kncp/) - everything you need to submit a complains is already provided.
+👉🏾👉🏾👉🏾 [Open /miru-systems-kncp](/miru-systems-kncp/) 👈🏾👈🏾👈🏾 - everything you need to submit a complains is already provided.
